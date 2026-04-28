@@ -1,0 +1,20 @@
+{
+  "name": "deskdragon-booking-bot",
+  "version": "1.0.0",
+  "description": "Automated desk booking bot for DeskDragon",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "book": "node src/index.js --now",
+    "book:debug": "node src/index.js --now --debug",
+    "book:tuesday": "node src/index.js --now --day=tuesday",
+    "book:thursday": "node src/index.js --now --day=thursday"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "luxon": "^3.4.4",
+    "node-cron": "^3.0.3",
+    "playwright": "^1.44.0",
+    "winston": "^3.13.0"
+  }
+}

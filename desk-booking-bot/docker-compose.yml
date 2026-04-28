@@ -1,0 +1,12 @@
+services:
+  booking-bot:
+    build: .
+    env_file: .env
+    volumes:
+      - ./logs:/app/logs
+      - ./screenshots:/app/screenshots
+    restart: unless-stopped
+    # Playwright needs these security settings in Docker
+    security_opt:
+      - seccomp:unconfined
+    shm_size: 256mb
